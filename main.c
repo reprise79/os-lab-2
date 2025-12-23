@@ -15,12 +15,12 @@
 int main() {
     Proc p;
 
-    printf("launching\n", CMD);
+    printf("launching **%s**\n", CMD);
 
     if (proc_start(CMD, &p)) {
 
         for(int i = 0; i < 3; i++) {
-            printf("main app working\n", i+1);
+            printf("main app working **%d**\n", i+1);
             SLEEP(1000);
         }
 
